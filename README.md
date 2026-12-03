@@ -77,7 +77,7 @@ GitHub: [@Doos-Dev](https://github.com/Doos-Dev)
 <!--tech stack icons-->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,aws,cpp,css,discord,docker,postgres,prisma,pug,dynamodb,express,figma,firebase,redis,github,html,java,js,linux,md,materialui,nginx,mongodb,mysql,nextjs,nodejs,postman,py,react,redux,tailwind,ts,vscode,kubernetes&perline=14" />
+    <img src="https://skillicons.dev/icons?i=github,git,java,idea,spotify,php,bash,powershell,aws,c,cs,cpp,discord,docker,hibernate,npm,pnpm,postgres,express,firebase,supabase,spring,gitlab,maven,flask,flutter,bootstrap,eclipse,css,html,js,ts,nextjs,nodejs,linux,arch,apple,md,mongodb,mysql,postman,azure,graphql,fastapi,py,pycharm,angular,kotlin,react,githubactions,vscode,visualstudio,wordpress,unity,windows,arduino,notion,instagram,twitter,kali,androidstudio,linkedin,gmail,ubuntu,clion,vercel,stackoverflow,anaconda,ai,ae,django,ruby,kubernetes&perline=14" />
   </a>
 </p>
 
